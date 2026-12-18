@@ -9,7 +9,7 @@ import bs58 from 'bs58';
 import { createDebridgeBridgeOrder } from '../../../utils/deBridge/createDeBridgeOrder';
 import { deBridgeOrderInput } from '../../../types';
 import { getEnvConfig } from '../../../utils';
-import { EVM_NATIVE_TOKEN, SOL, USDC } from '../../../utils/tokens';
+import { EVM_NATIVE_TOKEN, SOL } from '../../../utils/tokens';
 import { prepareSolanaTransaction } from '../../../utils/solana';
 import { CHAIN_IDS } from '../../../utils/chains';
 

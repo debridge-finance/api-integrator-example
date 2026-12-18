@@ -47,7 +47,7 @@ export async function getJsonRpcProviders() {
 
   } catch (error) {
     console.error(`Failed to connect: ${error instanceof Error ? error.message : String(error)}`);
-    throw new Error("Could not connect to a Provider.");
+    throw new Error("Could not connect to a Provider.", { cause: error });
   }
 
   return {

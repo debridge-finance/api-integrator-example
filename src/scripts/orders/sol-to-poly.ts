@@ -4,11 +4,11 @@ import {
   Wallet,
   TransactionRequest
 } from "ethers";
-import { VersionedTransaction, Connection, Keypair } from "@solana/web3.js";
+import { Connection, Keypair } from "@solana/web3.js";
 import bs58 from 'bs58';
 import { createDebridgeBridgeOrder } from '../../utils/deBridge/createDeBridgeOrder';
 import { deBridgeOrderInput } from '../../types';
-import { getEnvConfig, updatePriorityFee } from '../../utils';
+import { getEnvConfig } from '../../utils';
 import { EVM_NATIVE_TOKEN, SOL } from '../../utils/tokens';
 import { prepareSolanaTransaction } from '../../utils/solana';
 import { CHAIN_IDS } from '../../utils/chains';

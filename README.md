@@ -6,15 +6,30 @@ These examples will consume some of your funds if not changed.
  
 The code is provided as-is, without any guarantees that it will work. We are not responsible for any damages incurred by running it.
 
-## Prerequisites
+## Setup
 
-The prerequisites for running it are:
-- NodeJS 18+
-- installing dependencies
-- A `.env` file in the project root
+Use the Node.js version in `.nvmrc` and install the locked dependencies from the repository root.
 
-## Environment Variables 
-There are several environment variables you need to set in the `.env.` file:
+```bash
+nvm use
+npm ci
+```
+
+## Build and lint
+
+Run the same checks as CI from the repository root. Neither check needs a wallet or an `.env` file.
+
+```bash
+npm run lint
+npm run build
+```
+
+The build compiles the TypeScript examples into `dist/`. Use `npm run typecheck` to check types without writing files.
+
+## Running the scripts
+
+Before running an example, set the required environment variables in a `.env` file in the project root.
+
 ```bash
 SIGNER_PK="0x......"
 SOL_PK="..."
@@ -24,22 +39,8 @@ ARB_RPC_URL="https://arb-mainnet.g.alchemy.com/v2/<api_key>"
 SOL_RPC_URL="https://solana-mainnet.g.alchemy.com/v2/<api_key>"
 ```
 
-## Installing Dependencies
+Review the example and its transaction parameters before running it.
 
-To quickly switch to a supported node version:
-
-```bash
-nvm use
-```
-
-To install the dependencies, run:
-```bash
-npm install
-```
-
-## Running The Scripts
-
-One of the ways of running the scripts is:
 ```bash
 npx tsx ./src/scripts/orders/example-swap.ts
 ```

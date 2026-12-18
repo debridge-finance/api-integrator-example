@@ -1,4 +1,3 @@
-import { Reader } from "ethers/lib.commonjs/abi/coders/abstract-coder";
 import { post } from "../../../utils/http";
 
 async function main() {
