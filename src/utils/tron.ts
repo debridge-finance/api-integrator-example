@@ -16,7 +16,7 @@ export function hexToUtf8(hex?: string): string {
 	}
 }
 
-/** Convert an address to Tron hex41 format */
+/** Convert an address to TRON hex41 format */
 export function toTronHex41(tronWeb: TronWebNS.TronWeb, address: string): string {
 	if (address.startsWith("0x")) {
 		return `41${address.slice(2)}`;

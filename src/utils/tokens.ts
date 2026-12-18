@@ -14,7 +14,8 @@ export const USDC = {
   BASE: "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
   POLYGON: "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
   ARBITRUM: "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
-  BNB: "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d"
+  BNB: "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+  ARC: EVM_NATIVE_TOKEN.address // Native USDC on Arc uses 18 decimals.
 }
 
 export const USDT = {
