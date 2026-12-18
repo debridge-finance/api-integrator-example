@@ -2,10 +2,13 @@
   "compilerOptions": {
     "module": "commonjs",
     "esModuleInterop": true,
-    "target": "ES2020",
+    "target": "ES2022",
     "moduleResolution": "node",
     "sourceMap": true,
+    "rootDir": "src",
+    "noEmitOnError": true,
+    "skipLibCheck": true,
     "outDir": "dist"
   },
-  "lib": ["ES2020"]
+  "include": ["src/**/*.ts"]
 }

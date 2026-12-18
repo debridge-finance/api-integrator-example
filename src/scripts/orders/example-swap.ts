@@ -154,7 +154,7 @@ export async function getJsonRpcProviders(
         err instanceof Error ? err.message : String(err)
       }`
     );
-    throw new Error("Could not connect to one or more JSON-RPC providers.");
+    throw new Error("Could not connect to one or more JSON-RPC providers.", { cause: err });
   }
 
   return { polygonProvider, arbitrumProvider };
@@ -317,7 +317,7 @@ async function main() {
     console.error("\nError during approval:",
       err instanceof Error ? err.message : err
     );
-    throw new Error("Token approval failed—cannot proceed.");
+    throw new Error("Token approval failed—cannot proceed.", { cause: err });
   }
 
   // ===== Main Bridge Transaction =====

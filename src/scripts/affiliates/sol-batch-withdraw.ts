@@ -158,7 +158,7 @@ function splitInstructions(
   const checkSize = (instructions: TransactionInstruction[]) =>
     txs.getTransactionSize(compileTransaction(instructions));
 
-  for (const [i, instruction] of data.instructions.entries()) {
+  for (const [i, instruction] of instructions.entries()) {
     const size = checkSize([...subIxPack, instruction]);
 
     if (size && size <= PACKET_DATA_SIZE) {

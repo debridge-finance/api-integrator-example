@@ -119,7 +119,7 @@ async function main() {
     if (error instanceof Error) { console.error(` Message: ${error.message}`); }
     else { console.error(" An unexpected error occurred:", error); }
     // Stop execution if approval fails
-    throw new Error("Token approval failed. Cannot proceed with the bridge transaction.");
+    throw new Error("Token approval failed. Cannot proceed with the bridge transaction.", { cause: error });
   }
 
 
