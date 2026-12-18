@@ -16,7 +16,7 @@ export async function getJsonRpcProviders() {
     polygonProvider = new JsonRpcProvider(rpcUrls.polygonRpcUrl);
     console.log(`\nAttempting to connect to Arbitrum via: ${rpcUrls.arbRpcUrl}`);
     arbitrumProvider = new JsonRpcProvider(rpcUrls.arbRpcUrl);
-    console.log(`\nAttempting to connect to BNB via: ${rpcUrls.bnbRpcUrl}`);
+    console.log(`\nAttempting to connect to BNB Chain via: ${rpcUrls.bnbRpcUrl}`);
     bnbProvider = new JsonRpcProvider(rpcUrls.bnbRpcUrl);
     console.log(`\nAttempting to connect to Base via: ${rpcUrls.baseRpcUrl}`);
     baseProvider = new JsonRpcProvider(rpcUrls.baseRpcUrl);
@@ -31,7 +31,7 @@ export async function getJsonRpcProviders() {
     }
     if (rpcUrls.bnbRpcUrl) {
       const bnbNetwork = await bnbProvider.getNetwork();
-      console.log(`BNB connection successful. (Network: ${bnbNetwork.name}, Chain ID: ${bnbNetwork.chainId})`);
+      console.log(`BNB Chain connection successful. (Network: ${bnbNetwork.name}, Chain ID: ${bnbNetwork.chainId})`);
     }
     if (rpcUrls.baseRpcUrl) {
       const baseNetwork = await baseProvider.getNetwork();
